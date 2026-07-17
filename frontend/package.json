@@ -1,0 +1,14 @@
+{
+  "name": "smart-calc",
+  "version": "1.0.0",
+  "description": "Smart Calc - A simple calculator web application",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'No build step required'",
+    "test": "jest --env=jsdom"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
